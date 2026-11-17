@@ -179,7 +179,7 @@ After extracting the WHfB authentication key and device transport key, HelloThie
 
 ### Why MFA is Satisfied
 
-The PRT obtained through WHfB key authentication carries the MFA claim because WHfB itself is a multi factor authentication method (something you have: the device with the key, something you know: the PIN). This means the resulting access tokens bypass Conditional Access policies that require MFA.
+The PRT obtained through WHfB key authentication carries the MFA claim because WHfB itself is a multi factor authentication method. This means the resulting access tokens bypass Conditional Access policies that require MFA.
 
 ## Limitations
 
